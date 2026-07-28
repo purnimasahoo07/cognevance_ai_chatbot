@@ -136,9 +136,6 @@ The chatbot successfully recognizes predefined user intents and generates approp
 
 **Purnima Sahoo**
 
-Master of Computer Applications (MCA)
-
-Trident Academy of Technology
 
 ---
 
